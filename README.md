@@ -1,1 +1,1 @@
-# AsterLinkXP---VPN-WinXP
+# AsterLinkXP - VPN WinXP
